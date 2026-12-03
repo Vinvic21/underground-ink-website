@@ -1,4 +1,4 @@
-import { business, directionsHref } from '../data/businessInfo.js'
+import { directionsHref, whatsappHref } from '../data/businessInfo.js'
 
 export default function Hero() {
   return (
@@ -13,11 +13,11 @@ export default function Hero() {
           <span>Ink</span>
         </h1>
         <p className="lede">
-          A tattoo shop on Albert Pike Road in Hot Springs. Call the shop to ask about your idea
-          and availability, or stop by during opening hours.
+          A tattoo shop on Albert Pike Road in Hot Springs. Tap the button to book your tattoo on
+          WhatsApp. A message is ready to send, just fill in your details.
         </p>
         <div className="actions">
-          <a className="btn" href={business.phoneHref}>Call {business.phoneDisplay}</a>
+          <a className="btn btn-wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">Book with WhatsApp</a>
           <a className="btn btn-ghost" href={directionsHref} target="_blank" rel="noopener noreferrer">Get directions</a>
         </div>
       </div>

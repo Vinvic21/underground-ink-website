@@ -7,8 +7,8 @@ export const business = {
   city: 'Hot Springs',
   region: 'AR',
   postalCode: '71913',
-  phoneDisplay: '+1 501-547-3771',
-  phoneHref: 'tel:+15015473771',
+  whatsappDisplay: '+1 (936) 758-1151',
+  whatsappNumber: '19367581151', // digits only, country code first
   hours: [
     { day: 'Monday', time: 'Closed' },
     { day: 'Tuesday', time: '2 – 9 pm' },
@@ -21,6 +21,19 @@ export const business = {
 }
 
 export const fullAddress = `${business.street}, ${business.city}, ${business.region} ${business.postalCode}`
+export const bookingMessage =
+  `Hello ${business.name}! 👋\n` +
+  `I'd like to book a tattoo appointment.\n\n` +
+  `My name: \n` +
+  `Tattoo idea: \n` +
+  `Placement on body: \n` +
+  `Approximate size: \n` +
+  `Preferred day and time: \n\n` +
+  `Thank you!`
+
+export const whatsappHref =
+  `https://wa.me/${business.whatsappNumber}?text=${encodeURIComponent(bookingMessage)}`
+
 export const directionsHref =
   'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(`${business.name}, ${fullAddress}`)
 

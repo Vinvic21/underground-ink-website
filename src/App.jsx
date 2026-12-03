@@ -5,6 +5,7 @@ import Studio from './components/Studio.jsx'
 import Gallery from './components/Gallery.jsx'
 import Visit from './components/Visit.jsx'
 import Footer from './components/Footer.jsx'
+import WhatsAppFloat from './components/WhatsAppFloat.jsx'
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
         <Visit />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   )
 }

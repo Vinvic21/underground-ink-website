@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { business } from '../data/businessInfo.js'
+import { business, whatsappHref } from '../data/businessInfo.js'
 
 const links = [
   { href: '#about', label: 'About' },
@@ -24,7 +24,7 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <a className="btn btn-sm hide-sm" href={business.phoneHref}>Call {business.phoneDisplay}</a>
+        <a className="btn btn-sm btn-wa hide-sm" href={whatsappHref} target="_blank" rel="noopener noreferrer">Book with WhatsApp</a>
         <button
           type="button"
           className="menu-btn"

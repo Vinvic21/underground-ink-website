@@ -154,6 +154,25 @@ address { font-style: normal; margin-bottom: 1rem; }
 @keyframes fade { from { opacity: 0; } }
 @keyframes pop { from { opacity: 0; transform: scale(.94) translateY(14px); } }
 
+/* WhatsApp booking */
+.btn-wa { background: linear-gradient(145deg, #2fd66b, #128c4a);
+  box-shadow: 9px 9px 18px rgba(0,0,0,.5), -4px -4px 12px rgba(255,255,255,.05),
+              inset 3px 3px 6px rgba(255,255,255,.45), inset -4px -4px 8px rgba(0,60,20,.4); }
+.book { padding: clamp(1.4rem, 3vw, 2.2rem); margin-bottom: 1.5rem; text-align: center; }
+.book .steps { list-style: none; counter-reset: step; margin: 1rem auto 1.5rem; padding: 0; max-width: 40rem; text-align: left; display: grid; gap: .9rem; }
+.book .steps li { counter-increment: step; position: relative; padding-left: 3rem; color: var(--muted); }
+.book .steps li strong { color: var(--text); }
+.book .steps li::before { content: counter(step); position: absolute; left: 0; top: -.1rem; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 800; color: var(--ink); background: linear-gradient(145deg, #e0394a, var(--accent-deep)); }
+.wa-float { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 100;
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 3.6rem; padding: 0 1.2rem 0 1rem; border-radius: 999px;
+  color: #fff; text-decoration: none; font: 700 1rem/1 var(--sans);
+  background: linear-gradient(145deg, #2fd66b, #128c4a);
+  box-shadow: 8px 8px 18px rgba(0,0,0,.55), inset 3px 3px 6px rgba(255,255,255,.4), inset -4px -4px 8px rgba(0,60,20,.4);
+  transition: transform .2s ease; }
+.wa-float:hover { transform: translateY(-3px) scale(1.04); }
+.wa-float:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
 @media (max-width: 860px) {
   .menu-btn { display: flex; }
   .hide-sm { display: none; }

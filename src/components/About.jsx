@@ -14,7 +14,7 @@ export default function About() {
             The work shown here ranges from bold traditional designs to large black and grey pieces.
           </p>
           <p>
-            Have a look at the photos, then call the shop to talk through your idea. Please check the
+            Have a look at the photos, then book on WhatsApp to talk through your idea. Please check the
             opening hours below, as the shop is closed on Sundays and Mondays.
           </p>
           <ul className="tags">
